@@ -14,6 +14,8 @@
 | Vulnerability class | NULL pointer dereference, CWE-476 |
 | Impact | Denial of service / BSOD |
 
+![BSOD demo](demo.gif)
+
 ## Description
 
 Zef.sys is a filesystem minifilter driver shipped with Zillya Antivirus. It creates a control device at `\\.\EvFilterTest` that any user-mode process can open and send IOCTLs to.
